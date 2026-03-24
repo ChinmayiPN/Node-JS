@@ -2,7 +2,7 @@ const express = require("express");
 const app = express();
 
 app.get("/", (req, res) => {
-  res.send("This is a devops-project page for CI/CD Pipeline");
+  res.send("This is linked with Jenkins");
 });
 
 app.listen(3000, () => console.log("Server is running at PORT 3000"));
